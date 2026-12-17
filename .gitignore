@@ -1,0 +1,11 @@
+## Build generated
+build/
+
+## Local only: reference sources and throwaway probes
+to_fork/
+probe/
+
+## Other
+.DS_Store
+.env
+CLAUDE.md
